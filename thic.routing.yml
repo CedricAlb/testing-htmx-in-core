@@ -1,0 +1,15 @@
+thic.htmx_form:
+  path: '/thic/htmx-form'
+  defaults:
+    _controller: '\Drupal\thic\Controller\HtmxTestController::htmxForm'
+    _title: 'HTMX Test Form'
+  requirements:
+    _permission: 'access content'
+
+thic.htmx_update_models:
+  path: '/thic/htmx-update-models'
+  defaults:
+    _controller: '\Drupal\thic\Controller\HtmxTestController::htmxUpdateModels'
+  requirements:
+    _permission: 'access content'
+  methods: [POST]

@@ -1,0 +1,5 @@
+name: 'Testing HTMX in Core'
+type: module
+description: 'We are just testing HTMX in Drupal Core'
+package: Custom
+core_version_requirement: ^10 || ^11
